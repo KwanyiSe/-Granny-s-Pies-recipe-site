@@ -1,0 +1,92 @@
+/* index.css – Granny's Pies front page */
+body {
+    margin: 0;
+    font-family: 'Georgia', 'Garamond', serif;
+    background: #fef7e0;
+    color: #3e2a1f;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1600');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 5rem 2rem;
+    color: white;
+}
+
+h1 {
+    font-size: 4rem;
+    margin: 0;
+    text-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+    letter-spacing: 2px;
+}
+
+.tagline {
+    font-size: 1.4rem;
+    font-style: italic;
+    margin: 1rem 0 2rem;
+}
+
+.recipe-button {
+    display: inline-block;
+    background: #a4a400;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 40px;
+    font-size: 1.2rem;
+    transition: 0.2s;
+}
+
+.recipe-button:hover {
+    background: #7c7c00;
+    transform: scale(1.02);
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    flex-wrap: wrap;
+}
+
+.feature {
+    max-width: 250px;
+    text-align: center;
+    background: #fff8e7;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.feature h2 {
+    color: #a4a400;
+    font-size: 1.6rem;
+    margin-top: 0;
+}
+
+footer {
+    background: #3e2a1f;
+    color: #f0e6c5;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #f4c542;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.small {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
